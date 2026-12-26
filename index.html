@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!-- ================= HEADER SECTION ================= -->
+<header class="site-header">
+  <div class="header-container">
+
+    <!-- BRAND LOGO -->
+    <a href="#home" class="brand-logo" aria-label="MSP Vada Kadai Home">
+      <img
+        src="msp-vada-kadai-logo.webp"
+        alt="MSP Vada Kadai logo"
+      />
+    </a>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="primaryNav"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="navigation" id="primaryNav">
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#snacks" class="nav-link">Our Snacks</a></li>
+        <li><a href="#why-visit" class="nav-link">Why Choose Us</a></li>
+        <li><a href="#location" class="nav-link">Location</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      </ul>
+
+      <a href="#contact" class="header-cta">
+        Contact Us
+        <span aria-hidden="true">→</span>
+      </a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero-section" id="home">
+
+  <div class="hero-container">
+
+    <!-- LEFT SIDE: HERO CONTENT -->
+
+    <div class="hero-content">
+
+      <span class="hero-tag">
+        Traditional South Indian Snacks
+      </span>
+
+      <h1>
+        MSP Vada Kadai in
+        <span>Tenkasi District</span>
+      </h1>
+
+      <p class="hero-description">
+        Discover the familiar taste of traditional South Indian
+        vadai and snacks at MSP Vada Kadai. Explore local flavours
+        and find your nearby snack destination in Tenkasi District.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#snacks" class="hero-btn primary-btn">
+          Explore Our Snacks
+          <span aria-hidden="true">→</span>
+        </a>
+
+        <a href="#location" class="hero-btn secondary-btn">
+          Find Our Location
+        </a>
+
+      </div>
+
+      <div class="hero-highlight">
+        <span class="highlight-line"></span>
+        <p>Traditional Vadai | Local Flavours | Tenkasi</p>
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE: ENQUIRY FORM -->
+
+    <div class="hero-form-wrapper" id="contact">
+
+      <div class="hero-form-header">
+
+        <span class="form-label">WE ARE HERE TO HELP</span>
+
+        <h2>Get in Touch</h2>
+
+        <p>
+          Have a question about our snacks or location?
+          Send us your enquiry.
+        </p>
+
+      </div>
+
+      <form id="enquiryForm" class="enquiry-form">
+
+        <div class="form-group">
+
+          <label for="customerName">Your Name</label>
+
+          <input
+            type="text"
+            id="customerName"
+            name="customerName"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="customerPhone">Mobile Number</label>
+
+          <input
+            type="tel"
+            id="customerPhone"
+            name="customerPhone"
+            placeholder="Enter your mobile number"
+            autocomplete="tel"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            inputmode="numeric"
+            title="Enter a valid 10-digit mobile number"
+            required
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="customerEmail">Email Address</label>
+
+          <input
+            type="email"
+            id="customerEmail"
+            name="customerEmail"
+            placeholder="Enter your email address"
+            autocomplete="email"
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="customerMessage">Your Message</label>
+
+          <textarea
+            id="customerMessage"
+            name="customerMessage"
+            rows="3"
+            placeholder="Write your message here..."
+            required
+          ></textarea>
+
+        </div>
+
+
+        <button type="submit" class="form-submit-btn">
+          Submit Enquiry
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <p class="form-note">
+          We appreciate your interest in MSP Vada Kadai.
+        </p>
+
+        <p
+          id="formStatus"
+          class="form-status"
+          aria-live="polite"
+        ></p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about-section" id="about">
+
+  <div class="about-container">
+
+    <!-- LEFT SIDE: FOOD IMAGE -->
+
+    <div class="about-image-wrapper">
+
+      <div class="about-image-frame">
+
+        <img
+          src="images/traditional-vadai.jpg"
+          alt="Traditional South Indian vadai served on a banana leaf"
+          class="about-image"
+          loading="lazy"
+        >
+
+      </div>
+
+      <div class="about-image-label">
+        <span class="label-icon">✦</span>
+        <span>Traditional South Indian Flavours</span>
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE: ABOUT CONTENT -->
+
+    <div class="about-content">
+
+      <span class="about-tag">GET TO KNOW US</span>
+
+      <h2>
+        About
+        <span>MSP Vada Kadai</span>
+      </h2>
+
+      <div class="about-title-line"></div>
+
+      <p class="about-intro">
+        MSP Vada Kadai is a local food business in Tenkasi District,
+        Tamil Nadu, focused on traditional South Indian vadai and snacks.
+      </p>
+
+      <p class="about-description">
+        Vadai is a popular South Indian snack enjoyed by people
+        at different times of the day. Whether you are looking
+        for a quick snack or exploring familiar local flavours,
+        MSP Vada Kadai is a place to discover traditional vadai
+        and snack options.
+      </p>
+
+      <p class="about-description">
+        We aim to make it easy for local customers and visitors
+        to learn about our food offerings, find our location
+        and get in touch with us.
+      </p>
+
+
+      <!-- BUSINESS HIGHLIGHTS -->
+
+      <div class="about-highlights">
+
+        <div class="about-highlight-card">
+
+          <span class="highlight-icon">01</span>
+
+          <div>
+            <h3>Our Business</h3>
+            <p>Vada Kadai & Snacks</p>
+          </div>
+
+        </div>
+
+
+        <div class="about-highlight-card">
+
+          <span class="highlight-icon">02</span>
+
+          <div>
+            <h3>Our Location</h3>
+            <p>Tenkasi District, Tamil Nadu</p>
+          </div>
+
+        </div>
+
+
+        <div class="about-highlight-card">
+
+          <span class="highlight-icon">03</span>
+
+          <div>
+            <h3>Our Food Category</h3>
+            <p>Traditional South Indian Snacks</p>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <a href="#snacks" class="about-btn">
+        Discover Our Snacks
+        <span aria-hidden="true">→</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ============== TRADITIONAL SNACKS SECTION ============== -->
+
+<section class="snacks-section" id="snacks">
+
+  <div class="snacks-container">
+
+    <!-- SECTION HEADING -->
+
+    <div class="snacks-heading">
+
+      <span class="snacks-tag">OUR FOOD COLLECTION</span>
+
+      <h2>
+        Traditional Vada and
+        <span>South Indian Snacks</span>
+      </h2>
+
+      <div class="snacks-title-line"></div>
+
+      <p>
+        Discover familiar South Indian flavours with traditional
+        vadai and popular accompaniments. Explore the snack options
+        at MSP Vada Kadai in Tenkasi District.
+      </p>
+
+    </div>
+
+
+    <!-- FOOD CARDS -->
+
+    <div class="snacks-grid">
+
+      <!-- CARD 1: VADAI -->
+
+      <article class="snack-card">
+
+        <div class="snack-image-wrapper">
+
+          <img
+            src="images/traditional-vadai.jpg"
+            alt="Traditional crispy South Indian vadai"
+            class="snack-image"
+            loading="lazy"
+          >
+
+          <span class="snack-number">01</span>
+
+        </div>
+
+        <div class="snack-card-content">
+
+          <span class="snack-category">TRADITIONAL SNACK</span>
+
+          <h3>Crispy and Traditional Vadai</h3>
+
+          <p>
+            Vadai is a popular South Indian snack known for its
+            familiar flavour and enjoyable texture. It is a
+            favourite choice for people looking for a traditional
+            snack.
+          </p>
+
+          <a href="#contact" class="snack-link">
+            Enquire Now
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <!-- CARD 2: COCONUT CHUTNEY -->
+
+      <article class="snack-card">
+
+        <div class="snack-image-wrapper">
+
+          <img
+            src="images/coconut-chutney.jpg"
+            alt="Traditional South Indian coconut chutney"
+            class="snack-image"
+            loading="lazy"
+          >
+
+          <span class="snack-number">02</span>
+
+        </div>
+
+        <div class="snack-card-content">
+
+          <span class="snack-category">TRADITIONAL SIDE DISH</span>
+
+          <h3>Coconut Chutney</h3>
+
+          <p>
+            Coconut chutney is a familiar South Indian
+            accompaniment. Its mild coconut flavour makes
+            it a popular combination with many traditional snacks.
+          </p>
+
+          <a href="#contact" class="snack-link">
+            Enquire Now
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <!-- CARD 3: SAMBAR -->
+
+      <article class="snack-card">
+
+        <div class="snack-image-wrapper">
+
+          <img
+            src="images/sambar.jpg"
+            alt="Traditional South Indian sambar served in a bowl"
+            class="snack-image"
+            loading="lazy"
+          >
+
+          <span class="snack-number">03</span>
+
+        </div>
+
+        <div class="snack-card-content">
+
+          <span class="snack-category">SOUTH INDIAN FAVOURITE</span>
+
+          <h3>Traditional Sambar</h3>
+
+          <p>
+            Sambar is a well-known South Indian dish prepared
+            with a blend of spices and vegetables. It is commonly
+            enjoyed alongside a variety of South Indian foods.
+          </p>
+
+          <a href="#contact" class="snack-link">
+            Enquire Now
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- BOTTOM MESSAGE -->
+
+    <div class="snacks-bottom">
+
+      <div class="snacks-bottom-content">
+
+        <span class="bottom-star">✦</span>
+
+        <p>
+          Explore traditional South Indian snack flavours
+          at MSP Vada Kadai.
+        </p>
+
+      </div>
+
+      <a href="#contact" class="snacks-contact-btn">
+        Contact Us
+        <span aria-hidden="true">→</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================ WHY VISIT SECTION ================ -->
+
+<section class="why-visit-section" id="why-visit">
+
+  <div class="why-visit-container">
+
+    <!-- SECTION HEADING -->
+
+    <div class="why-visit-heading">
+
+      <span class="why-tag">WHY CHOOSE MSP</span>
+
+      <h2>
+        Why Visit
+        <span>MSP Vada Kadai?</span>
+      </h2>
+
+      <div class="why-title-line"></div>
+
+      <p>
+        Looking for traditional South Indian snacks in Tenkasi?
+        Explore MSP Vada Kadai and discover familiar local
+        snack choices in a simple and welcoming setting.
+      </p>
+
+    </div>
+
+
+    <!-- FEATURE CARDS -->
+
+    <div class="why-features-grid">
+
+      <!-- FEATURE 1 -->
+
+      <article class="why-feature-card">
+
+        <div class="why-icon">
+          <span aria-hidden="true">✦</span>
+        </div>
+
+        <span class="why-card-number">01</span>
+
+        <h3>Traditional South Indian Taste</h3>
+
+        <p>
+          Explore traditional vadai and familiar South Indian
+          snack flavours that many people enjoy.
+        </p>
+
+      </article>
+
+
+      <!-- FEATURE 2 -->
+
+      <article class="why-feature-card">
+
+        <div class="why-icon">
+          <span aria-hidden="true">♨</span>
+        </div>
+
+        <span class="why-card-number">02</span>
+
+        <h3>Familiar Snack Choices</h3>
+
+        <p>
+          Discover popular snack options and check the
+          available food items at MSP Vada Kadai.
+        </p>
+
+      </article>
+
+
+      <!-- FEATURE 3 -->
+
+      <article class="why-feature-card">
+
+        <div class="why-icon">
+          <span aria-hidden="true">⌖</span>
+        </div>
+
+        <span class="why-card-number">03</span>
+
+        <h3>Local Food Destination</h3>
+
+        <p>
+          Explore a local food business in Tenkasi District
+          when looking for traditional vadai and snacks.
+        </p>
+
+      </article>
+
+
+      <!-- FEATURE 4 -->
+
+      <article class="why-feature-card">
+
+        <div class="why-icon">
+          <span aria-hidden="true">➜</span>
+        </div>
+
+        <span class="why-card-number">04</span>
+
+        <h3>Easy Location and Contact</h3>
+
+        <p>
+          Check the shop's address, Google Maps location
+          and contact details before planning your visit.
+        </p>
+
+      </article>
+
+    </div>
+
+
+    <!-- BOTTOM CTA -->
+
+    <div class="why-visit-cta">
+
+      <div class="why-cta-content">
+
+        <span class="why-cta-label">DISCOVER LOCAL FLAVOURS</span>
+
+        <h3>Explore MSP Vada Kadai in Tenkasi</h3>
+
+        <p>
+          Looking for traditional vadai and snacks?
+          Get in touch with us to learn more.
+        </p>
+
+      </div>
+
+      <a href="#contact" class="why-cta-button">
+        Get in Touch
+        <span aria-hidden="true">→</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================ LOCATION SECTION ================ -->
+
+<section class="location-section" id="location">
+
+  <div class="location-container">
+
+    <!-- SECTION HEADING -->
+
+    <div class="location-heading">
+
+      <span class="location-tag">COME AND FIND US</span>
+
+      <h2>
+        Find MSP Vada Kadai
+        <span>in Tenkasi</span>
+      </h2>
+
+      <div class="location-title-line"></div>
+
+      <p>
+        Planning to visit MSP Vada Kadai?
+        Check our shop address and location to plan your visit.
+      </p>
+
+    </div>
+
+
+    <!-- LOCATION CONTENT -->
+
+    <div class="location-content">
+
+      <!-- LEFT SIDE: BUSINESS DETAILS -->
+
+      <div class="location-details">
+
+        <span class="location-subtitle">VISIT OUR SHOP</span>
+
+        <h3>We'd Love to Welcome You!</h3>
+
+        <p class="location-description">
+          Looking for traditional vadai and snacks in Tenkasi
+          District? Find our shop using the location details below.
+        </p>
+
+
+        <!-- ADDRESS -->
+
+        <div class="location-info-card">
+
+          <div class="location-icon" aria-hidden="true">⌖</div>
+
+          <div class="location-info-text">
+
+            <h4>Our Address</h4>
+
+            <p>
+              [Add verified shop address]
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="location-info-card">
+
+          <div class="location-icon" aria-hidden="true">☎</div>
+
+          <div class="location-info-text">
+
+            <h4>Contact Number</h4>
+
+            <p>
+              [Add business mobile number]
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- BUSINESS HOURS -->
+
+        <div class="location-info-card">
+
+          <div class="location-icon" aria-hidden="true">◷</div>
+
+          <div class="location-info-text">
+
+            <h4>Business Hours</h4>
+
+            <p>
+              [Add confirmed opening and closing times]
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- DIRECTIONS BUTTON -->
+
+        <a
+          href="[ADD_GOOGLE_MAPS_DIRECTIONS_LINK]"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="location-directions-btn"
+        >
+          Get Directions
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+
+
+      <!-- RIGHT SIDE: GOOGLE MAP -->
+
+      <div class="location-map-wrapper">
+
+        <div class="map-heading">
+
+          <div>
+            <span class="map-label">FIND US ON THE MAP</span>
+            <h3>Our Location</h3>
+          </div>
+
+          <span class="map-pin-icon" aria-hidden="true">⌖</span>
+
+        </div>
+
+        <div class="google-map">
+
+          <iframe
+            src="PASTE_GOOGLE_MAPS_EMBED_URL_HERE"
+            title="Map showing MSP Vada Kadai location in Tenkasi"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+
+        </div>
+
+        <p class="map-note">
+          Use the map to view the shop location and plan your route.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- BOTTOM LOCATION BANNER -->
+
+    <div class="location-bottom-banner">
+
+      <div class="location-banner-text">
+
+        <span>YOUR LOCAL SNACK DESTINATION</span>
+
+        <h3>Looking for MSP Vada Kadai in Tenkasi District?</h3>
+
+        <p>
+          Contact us or check the map to plan your visit.
+        </p>
+
+      </div>
+
+      <a href="#contact" class="location-contact-btn">
+        Contact Us
+        <span aria-hidden="true">→</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- Section 7: Customer Reviews and Ratings -->
+<section class="reviews-section" id="reviews">
+    <div class="reviews-container">
+
+        <div class="reviews-heading">
+            <span class="reviews-label">CUSTOMER FEEDBACK</span>
+            <h2>Customer Reviews and Ratings</h2>
+            <p>
+                Customer feedback helps us understand their experience.
+                Explore genuine reviews and share your experience with
+                MSP Vada Kadai.
+            </p>
+        </div>
+
+        <div class="reviews-grid">
+
+            <!-- Review Card 1 -->
+            <article class="review-card">
+                <div class="review-icon">“</div>
+                <h3>Customer Experience</h3>
+                <p>
+                    [Add a genuine customer review about the food
+                    and overall experience.]
+                </p>
+                <span class="review-author">[Customer Name]</span>
+            </article>
+
+            <!-- Review Card 2 -->
+            <article class="review-card">
+                <div class="review-icon">“</div>
+                <h3>Food and Taste</h3>
+                <p>
+                    [Add genuine customer feedback about the taste
+                    and quality of the food.]
+                </p>
+                <span class="review-author">[Customer Name]</span>
+            </article>
+
+            <!-- Review Card 3 -->
+            <article class="review-card">
+                <div class="review-icon">“</div>
+                <h3>Overall Experience</h3>
+                <p>
+                    [Add a genuine customer comment about their
+                    experience at MSP Vada Kadai.]
+                </p>
+                <span class="review-author">[Customer Name]</span>
+            </article>
+
+        </div>
+
+        <div class="reviews-cta">
+            <h3>Have You Visited MSP Vada Kadai?</h3>
+            <p>
+                We would love to hear about your experience.
+                Share your honest feedback with us.
+            </p>
+
+            <a href="[ADD_GOOGLE_BUSINESS_PROFILE_REVIEW_LINK]"
+               class="reviews-button"
+               target="_blank"
+               rel="noopener noreferrer">
+                Write a Review
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Section 8: Explore Local Food and Restaurants -->
+<section class="local-food-section" id="local-food">
+    <div class="local-food-container">
+
+        <div class="local-food-heading">
+            <span class="local-food-label">EXPLORE LOCAL FOOD</span>
+            <h2>Explore Local Food and Restaurants in Tenkasi</h2>
+            <p>
+                Discover traditional South Indian food, local snacks
+                and popular food options in Tenkasi District.
+                Explore the local food culture and enjoy authentic flavours.
+            </p>
+        </div>
+
+        <div class="local-food-grid">
+
+            <!-- Card 1 -->
+            <article class="local-food-card">
+                <div class="food-card-image">
+                    <img src="images/south-indian-food.jpg"
+                         alt="Traditional South Indian food in Tenkasi"
+                         loading="lazy">
+                </div>
+
+                <div class="food-card-content">
+                    <span class="food-card-number">01</span>
+                    <h3>Traditional South Indian Food</h3>
+                    <p>
+                        Explore traditional South Indian food and
+                        familiar local flavours enjoyed across Tenkasi.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="local-food-card">
+                <div class="food-card-image">
+                    <img src="images/local-snacks.jpg"
+                         alt="Traditional local snacks and vadai"
+                         loading="lazy">
+                </div>
+
+                <div class="food-card-content">
+                    <span class="food-card-number">02</span>
+                    <h3>Local Snacks and Street Food</h3>
+                    <p>
+                        Discover local snack varieties, crispy vadai
+                        and traditional treats available in the region.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="local-food-card">
+                <div class="food-card-image">
+                    <img src="images/local-restaurants.jpg"
+                         alt="Restaurant dining options in Tenkasi"
+                         loading="lazy">
+                </div>
+
+                <div class="food-card-content">
+                    <span class="food-card-number">03</span>
+                    <h3>Restaurants in Tenkasi</h3>
+                    <p>
+                        Explore dining options and food destinations
+                        when visiting Tenkasi District.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="local-food-card">
+                <div class="food-card-image">
+                    <img src="images/tenkasi-local-food.jpg"
+                         alt="Local food culture in Tenkasi District"
+                         loading="lazy">
+                </div>
+
+                <div class="food-card-content">
+                    <span class="food-card-number">04</span>
+                    <h3>Explore Tenkasi Food Culture</h3>
+                    <p>
+                        Experience the local food culture and discover
+                        traditional food choices around Tenkasi.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="local-food-banner">
+            <div>
+                <h3>Looking for Traditional Vadai in Tenkasi?</h3>
+                <p>
+                    Visit MSP Vada Kadai and explore traditional
+                    South Indian snack options.
+                </p>
+            </div>
+
+            <a href="#location" class="local-food-button">
+                Find Our Location
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Section 9: Frequently Asked Questions -->
+<section class="faq-section" id="faqs">
+    <div class="faq-container">
+
+        <div class="faq-heading">
+            <span class="faq-label">GOT QUESTIONS?</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>
+                Find answers to common questions about MSP Vada Kadai,
+                our location and traditional South Indian snacks in Tenkasi.
+            </p>
+        </div>
+
+        <div class="faq-list">
+
+            <!-- FAQ 1 -->
+            <div class="faq-item active">
+                <button class="faq-question" type="button"
+                        aria-expanded="true">
+                    <span>1. Where is MSP Vada Kadai located?</span>
+                    <span class="faq-icon">−</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        MSP Vada Kadai is located in Tenkasi District,
+                        Tamil Nadu. Please check our location section
+                        for the verified shop address and directions.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button"
+                        aria-expanded="false">
+                    <span>2. What food is available at MSP Vada Kadai?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        MSP Vada Kadai focuses on traditional South
+                        Indian vadai and snacks. Please contact the shop
+                        to confirm the currently available menu items.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button"
+                        aria-expanded="false">
+                    <span>3. Why should I visit MSP Vada Kadai?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Visit MSP Vada Kadai to explore traditional
+                        South Indian snack options in Tenkasi District.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button"
+                        aria-expanded="false">
+                    <span>4. How can I contact MSP Vada Kadai?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        You can contact MSP Vada Kadai using the
+                        verified mobile number provided in our
+                        location and contact section.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button"
+                        aria-expanded="false">
+                    <span>5. What are the opening hours of MSP Vada Kadai?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Please check the latest business hours in
+                        our location section or contact the shop
+                        before visiting.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 6 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button"
+                        aria-expanded="false">
+                    <span>6. How can I find directions to MSP Vada Kadai?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Visit the location section of our website
+                        and use the Google Maps directions link
+                        to find the shop.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="faq-bottom">
+            <h3>Still Have Questions?</h3>
+            <p>Get in touch with MSP Vada Kadai for more information.</p>
+            <a href="#location" class="faq-contact-button">
+                Contact Us
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Section 10: Final Visit CTA -->
+<section class="visit-cta-section" id="contact">
+    <div class="visit-cta-container">
+
+        <div class="visit-cta-content">
+
+            <span class="visit-cta-label">
+                YOUR LOCAL FOOD DESTINATION
+            </span>
+
+            <h2>
+                Visit <span>MSP Vada Kadai</span> Today!
+            </h2>
+
+            <p>
+                Looking for traditional vadai and South Indian snacks
+                in Tenkasi District? Visit MSP Vada Kadai and explore
+                our traditional snack options.
+            </p>
+
+            <div class="visit-cta-highlights">
+                <div class="visit-highlight">
+                    <span class="visit-highlight-icon">📍</span>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>Tenkasi District, Tamil Nadu</p>
+                    </div>
+                </div>
+
+                <div class="visit-highlight">
+                    <span class="visit-highlight-icon">🍽️</span>
+                    <div>
+                        <h3>Food Category</h3>
+                        <p>Traditional Vadai & Snacks</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="visit-cta-buttons">
+                <a href="[ADD_GOOGLE_MAPS_DIRECTIONS_LINK]"
+                   class="visit-primary-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Get Directions
+                </a>
+
+                <a href="#location" class="visit-secondary-button">
+                    Contact Our Shop
+                </a>
+            </div>
+
+        </div>
+
+        <div class="visit-cta-image">
+            <img src="images/msp-vada-kadai-food.jpg"
+                 alt="Traditional South Indian vadai at MSP Vada Kadai"
+                 loading="lazy">
+
+            <div class="visit-image-caption">
+                <span>MSP</span>
+                <p>Traditional Taste, Local Flavours</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+        <!-- Brand Information -->
+        <div class="footer-brand">
+
+            <a href="#home" class="footer-logo">
+                MSP <span>VADA KADAI</span>
+            </a>
+
+            <p>
+                Discover traditional South Indian vadai and snacks
+                at MSP Vada Kadai in Tenkasi District, Tamil Nadu.
+                Explore local flavours and enjoy traditional snack options.
+            </p>
+
+            <div class="footer-social-links">
+                <a href="[ADD_INSTAGRAM_PROFILE_URL]"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">Instagram</a>
+
+                <a href="[ADD_FACEBOOK_PROFILE_URL]"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">Facebook</a>
+
+                <a href="[ADD_WHATSAPP_LINK]"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">WhatsApp</a>
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#snacks">Our Food</a></li>
+                <li><a href="#why-visit">Why Choose Us</a></li>
+                <li><a href="#reviews">Customer Reviews</a></li>
+            </ul>
+        </div>
+
+        <!-- Explore -->
+        <div class="footer-column">
+            <h3>Explore More</h3>
+
+            <ul>
+                <li><a href="#location">Our Location</a></li>
+                <li><a href="#local-food">Local Food in Tenkasi</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="footer-column footer-contact">
+            <h3>Contact Information</h3>
+
+            <p>
+                <strong>Location</strong>
+                <span>Tenkasi District, Tamil Nadu</span>
+            </p>
+
+            <p>
+                <strong>Phone</strong>
+                <a href="tel:[ADD_PHONE_NUMBER]">
+                    [Add Business Phone Number]
+                </a>
+            </p>
+
+            <p>
+                <strong>Business</strong>
+                <span>Traditional Vadai & Snacks</span>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+
+        <p>
+            &copy; <span id="currentYear"></span>
+            MSP Vada Kadai. All Rights Reserved.
+        </p>
+
+        <p>
+            <a href="#home">Back to Top ↑</a>
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
